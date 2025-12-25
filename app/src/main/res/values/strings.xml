@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Whisper</string>
+
+    <!-- Splash Screen -->
+    <string name="app_title">Whisper</string>
+    <string name="app_subtitle">Keep your thoughts safe and simple.</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Login/Signup Screen -->
+    <string name="login_to_chat_app">Login to Chat App</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="signup_prompt">Don\'t have an account? Sign Up</string>
+    <string name="create_an_account">Create an Account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="signup">Sign Up</string>
+    <string name="login_prompt">Already have an account? Login</string>
+
+    <!-- Main Screen -->
+    <string name="chats">Chats</string>
+    <string name="calls">Calls</string>
+    <string name="people">People</string>
+    <string name="search_hint">Search messages</string>
+    <string name="search_icon">Search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="close_selection_mode">Close selection mode</string>
+    <string name="delete_selected_messages">Delete selected messages</string>
+    <string name="selected_count_placeholder">%d selected</string>
+    <string name="chats_tab">Chats</string>
+    <string name="calls_tab">Calls</string>
+    <string name="people_tab">People</string>
+
+    <!-- Add Message Screen -->
+    <string name="add_your_text_here">Add your text here</string>
+    <string name="image_preview_description">Preview of the image to be sent</string>
+    <string name="camera_icon_description">Take a photo with the camera</string>
+    <string name="gallery_icon_description">Select a photo from the gallery</string>
+    <string name="save">Save</string>
+    <string name="send">Send</string>
+    <string name="empty_message_error">Cannot send an empty message.</string>
+    <string name="create_image_file_error">Error creating image file.</string>
+    <string name="message_sent_toast">Message sent!</string>
+
+    <!-- Edit Message Screen -->
+    <string name="edit_message_title">Edit Message</string>
+    <string name="cancel">Cancel</string>
+    <string name="update">Update</string>
+    <string name="select_from_gallery">Select an image from gallery</string>
+    <string name="take_photo">Take a photo with the camera</string>
+    <string name="replace_image">Replace Image</string>
+    <string name="cancel_and_close">Cancel and close</string>
+
+    <!-- View Message Screen -->
+    <string name="go_back">Go back</string>
+    <string name="message_date_placeholder">Message Date</string>
+    <string name="more_options">More options</string>
+    <string name="edit_message">Edit message</string>
+    <string name="delete_message">Delete message</string>
+    <string name="share_message">Share message</string>
+    <string name="copy_message">Copy message</string>
+    <string name="attached_image_placeholder">Attached image</string>
+
+    <!-- Chat Item -->
+    <string name="user_name_placeholder">User Name</string>
+    <string name="last_message_placeholder">Last message content</string>
+</resources>
